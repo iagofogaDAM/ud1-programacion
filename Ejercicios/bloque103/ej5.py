@@ -16,4 +16,4 @@ elif opc == "2" :
 elif opc == "3" :
     print ("SALIENDO!")
 else :
-    print ("ErRor 404 , USA UNA OPCIÓN VALIDA")
+    print ("Opción no válida")
