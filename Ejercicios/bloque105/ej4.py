@@ -1,5 +1,4 @@
 def tirardado():
-    import random
     n = random.randint(1, 6)
     return n
     
@@ -20,7 +19,7 @@ def jugar_ronda():
         print("Empate")
 
     
-
+import random
 entrada = input("JUEGAS? : ")
 if entrada == "SI" :
     jugar_ronda()

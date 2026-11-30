@@ -7,6 +7,5 @@ for i in range(2, n + 1):
         if i % j == 0:
             primo = False
             break
-
-    if primo:
-        print(i)
+    else:
+        print(i , "es primo")

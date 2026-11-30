@@ -18,5 +18,6 @@ while  True :
          print ("SALIENDO!")
          break
     else :
-         print ("ErRor 404 , USA UNA OPCIÓN VALIDA")   
+        print ("Opción no válida")  
+        continue 
     

@@ -1,8 +1,15 @@
-def saludar(nombre, formal=False):
-    if formal == False:
-        print("Hola",nombre)
-    else :
-        print("Buenos días,",nombre)
+variable = "adios"
+print(variable)
 
-saludar("paco",True)
-saludar("paco")
+def saludar(nombre, formal=False):
+    variable = "hola"
+    print(variable)
+    if formal:
+        return "Buenos días, " + nombre + "."
+    else:
+        return "¡Hola, " + nombre + "!"
+
+
+print(saludar("paco", True))
+print(saludar("paco"))
+print(variable)

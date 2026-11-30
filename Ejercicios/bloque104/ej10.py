@@ -4,7 +4,7 @@ num1 = 0
 num2 = 1
 
 for i in range(1, n + 1):
-    for j in range(i):
+    for j in range(n):
         print(num1, end=" ")
 
         resultado = num1 + num2
