@@ -9,6 +9,6 @@ elif ca >= 3 and s == "S":
 elif ca < 3 and s == "S":
      print (pi * 0.95)
 else :
-     print ("NO HAY DESCUENTO!" , pi , "Hazte Socio Joder! ")
+     print ("NO HAY DESCUENTO!" , pi , "Hazte Socio! ")
 
     
