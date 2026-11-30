@@ -1,19 +1,21 @@
-# edad_texto = "23"
-# altura_texto = "1.75"
-# peso_texto = "true"
+edad_texto = "23"
+altura_texto = "1.75"
+peso_texto = "70"
+mayoredad_texto = "True"
 
-# edad_texto = int(edad_texto)
-# altura_texto = float(altura_texto)
-
-edad_texto = input("Dime tu edad: ")
-altura_texto = input("Dime tu altura en metros: ")
-peso_texto = input("Dime tu peso en kg: ")
-
+#Edad de texto a numero entero
 edad = int(edad_texto)
+#Altura de texto a numero con decimales
 altura = float(altura_texto)
+#Peso de texto a numero con decimales
 peso = float(peso_texto)
+#Cambio de texto a bool marcando True , corrigiendose despues por el condicional
+mayoredad = bool(mayoredad_texto)
 
-mayoredad = edad >= 18
+if edad >= 18:
+    mayoredad = True
+else:
+    mayoredad = False
 
 
 imc = (peso) / (altura ** 2)
