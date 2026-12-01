@@ -24,6 +24,6 @@ try:
 except TypeError:
     print("Error: Los años deben ser números enteros.")
 except ValueError:
-    print("Error: El año de nacimiento no puede ser posterior al año actual.")
+    print("Error: El año de nacimiento no puede ser posterior al añow actual.")
     
 
