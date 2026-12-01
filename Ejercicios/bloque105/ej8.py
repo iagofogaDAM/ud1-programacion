@@ -1,9 +1,13 @@
-def pedir_entero_positivo():
-    while True:
-        numero = int(input("Dame un número: "))
-        if numero > 0:
-            return numero
-        print("Dame un número entero que sea positivo")
+def pedir_entero_positivo(mensaje):
+    numero = int(input(mensaje))
+    while numero <= 0:
+        print("El número debe ser positivo")
+        numero = int(input(mensaje))
+    return numero
 
-numero = pedir_entero_positivo()
-print("Tu número:", numero)
+
+edad = pedir_entero_positivo("Dame tu edad: ")
+dinero = pedir_entero_positivo("Dame una cantidad de dinero: ")
+
+print("Tu edad:", edad)
+print("Tu dinero:", dinero)

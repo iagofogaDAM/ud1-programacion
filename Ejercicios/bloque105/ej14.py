@@ -1,10 +1,17 @@
-#LA FUNCION CALCULA EL PRECIO TOTAL DE UNA COMPRA , 
-#ASI COMO EL PRECIO ANTES DE DESCUENTO Y DESPUES PERO SIN IMPRIMIR DICHO VALOR 
 def calcular_precio_final(precio: float, cantidad: int, descuento: float = 0) -> float:
-    tot = (precio * cantidad)
-    des = (tot * (descuento / 100))
-    total = (precio * cantidad - des)
-    print ("El precio total es: ", total)
+    """Calcula el precio final de una compra: precio por cantidad, menos el descuento (en %) sobre ese total."""
+    total = precio * cantidad
+    return total - total * descuento / 100
 
-calcular_precio_final(3 , 7 , 10)
-calcular_precio_final(3 , 7)
+
+# Sin descuento
+print(calcular_precio_final(10.5, 3))
+
+# Con el descuento en posición
+print(calcular_precio_final(20, 2, 10))
+
+# Con el descuento como argumento con nombre
+print(calcular_precio_final(15.99, 4, descuento=25))
+
+# Con todos los argumentos con nombre
+print(calcular_precio_final(precio=100, cantidad=1, descuento=50))

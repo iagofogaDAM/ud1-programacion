@@ -5,10 +5,10 @@ def doble_numero() :
         try:
             num = float(input("Dame un numero: "))
         except ValueError:
-            print("Eso no es un numero valido")
+            print("Eso no es un número válido.")
             continue
         else :
             doble = (num * 2)
-            print("El doble de tu numero es: ",doble)
+            print("El doble es:",doble,".")
             break
 doble_numero()
