@@ -1,17 +1,14 @@
-n = int(input("¿Cuántas filas quieres?: "))
+# Serie de Fibonacci: se muestran los n primeros términos
 
-num1 = 0
-num2 = 1
+n = int(input("¿Cuántos términos quieres mostrar? "))
 
-for i in range(1, n + 1):
-    for j in range(n):
-        print(num1, end=" ")
+a = 0  # término actual
+b = 1  # siguiente término
 
-        resultado = num1 + num2
-        num1 = num2
-        num2 = resultado
-
-    print()
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+print()  # salto de línea final
 
 
 

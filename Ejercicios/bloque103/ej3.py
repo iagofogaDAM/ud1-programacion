@@ -1,5 +1,5 @@
 edad = int(input("Dime tu edad"))
 if edad < 18 :
-    print ("Eres Menor de Edad")
+    print ("Eres Menor de edad")
 else :
-    print ("Eres mayor de Edad")
+    print ("Eres mayor de edad")

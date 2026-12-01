@@ -26,11 +26,11 @@ elif m in [4, 6, 9, 11] and d > 30 :
 
 elif d > 31 :
 
-    print ("'Fecha no válida")
+    print ("Fecha no válida")
 
 else :
 
-    print ("Fecha valida")
+    print ("Fecha válida")
 
 
     

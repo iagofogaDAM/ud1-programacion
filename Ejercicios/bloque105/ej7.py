@@ -1,13 +1,13 @@
-
-def convertir_temperatura(grados, a_fahrenheit=False):
+def convertir_temperatura(grados, a_fahrenheit=True):
     if a_fahrenheit:
-        gradosf = float(grados * 9 / 5) + 32
-        print(gradosf, "°F")
+        return grados * 9 / 5 + 32
     else:
-        gradosc = float(grados - 32) * 5 / 9
-        print(gradosc, "°C")
+        return (grados - 32) * 5 / 9
 
 
 grados = float(input("Dame unos grados: "))
-convertir_temperatura(grados)
+
+print(convertir_temperatura(grados), "°F")
+print(convertir_temperatura(grados, False), "°C")
+print(convertir_temperatura(grados, a_fahrenheit=False), "°C")
 

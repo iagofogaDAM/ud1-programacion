@@ -1,10 +1,11 @@
-def tirardado():
+import random
+def tirar_dado():
     n = random.randint(1, 6)
     return n
     
 
 def tirar_dos_dados():
-    return tirardado() + tirardado()
+    return tirar_dado() + tirar_dado()
 
 def jugar_ronda():
     dados1 = tirar_dos_dados()
@@ -12,16 +13,11 @@ def jugar_ronda():
     print("Tu tirada" , dados1)
     print("Tirada de la banca" , dados2)
     if dados1 > dados2 :
-        print ("Ganas tú!")
+        print ("Ganas tú")
     if dados1 < dados2 :
         print("Gana la banca")
     if dados1 == dados2:
         print("Empate")
 
     
-import random
-entrada = input("JUEGAS? : ")
-if entrada == "SI" :
-    jugar_ronda()
-else :
-    exit
+jugar_ronda()
