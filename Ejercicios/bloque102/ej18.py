@@ -1,3 +1,4 @@
+"""Calcula cuánto debe pagar cada amigo y los saldos de cada uno en un gasto compartido."""
 # Pedimos lo que ha adelantado cada amigo
 cant1 = float(input("Cuánto ha pagado el primero: "))
 cant2 = float(input("Cuánto ha pagado el segundo: "))

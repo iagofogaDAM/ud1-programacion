@@ -1,7 +1,7 @@
-nombre = input("Introduce el nombre del personaje: ")
-nivel = int(input("Introduce el nivel del personaje: "))
-vida = float(input("Introduce la vida del personaje: "))
-esta_vivo = bool(input("Introduce si el personaje está vivo (True/False): "))
+nombre = "paco"
+nivel = 15
+vida = 100
+esta_vivo = True
 VIDA_MAXIMA = 100.0 
 print("Nombre del personaje:", nombre)
 print("Nivel del personaje:", nivel)
