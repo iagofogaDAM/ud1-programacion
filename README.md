@@ -69,6 +69,15 @@ ticket = cerrar_ticket(total,articulos)
 def cerrar_ticket(total,articulos):
     print("Has comprado ",articulos, "articulos")
     print("El precio total es de :",total,"€")
+## 30/11/26
+
+## 1/12/26
+
+## 04/12/26
+
+## 08/12/26
+
+He ido haciendo los ejercicios del bloque 110 con la teoria y no he encontrado ningun problema
 
 
  
