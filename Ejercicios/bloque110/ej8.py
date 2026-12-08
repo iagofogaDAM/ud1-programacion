@@ -19,15 +19,15 @@ def cumple_longitud(comprobar):
         return True
 def tiene_digito(comprobar):
     numeros = "0123456789"
-    for numero in numeros:
-        if numero in comprobar:
+    for caracter in comprobar:
+        if caracter in numeros:
             return True            
     else:
         print("La contraseña debe contener al menos un dígito")        
 def tiene_mayus(comprobar):
     mayus = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-    for letra_mayus in mayus:
-        if letra_mayus in contraseña:
+    for caracter in comprobar:
+        if caracter in mayus:
             return True
     else:
         print("La contraseña debe contener al menos una letra mayúscula")
