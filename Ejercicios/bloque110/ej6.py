@@ -3,8 +3,8 @@
 # Muestra cuántas palabras tiene la frase en total y, después, 
 # la frase con esa palabra sustituida por tantos asteriscos como letras tenga.
 
-frase = input("Dime una frase")
-prohibida = "podrida"
+frase = input("Dime una frase: ")
+prohibida = input("Dime la palabra prohibida: ")
 
 def cantidad_palabras(n):
     cantidad = len(n.split())
