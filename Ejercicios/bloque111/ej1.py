@@ -9,23 +9,34 @@
 
 
 
-lista  = ['lavarropa' ,'lavarperro','lavarcoche','lavarcasa']
+
+lista = ['lavarropa', 'lavarperro', 'lavarcoche', 'lavarcasa']
 
 def añadir_tarea(tarea):
     lista.append(tarea)
 
-lista[0] = True
+def borrar_si_acabada(i):
+    print("Completada:", lista[i])
+    lista.remove(lista[i])
 
-def borrar_si_acabada():
-    for i in lista:
-        if i == True:
-            lista.remove(i)
-            print(lista[i])
+while True:
+    n = int(input("Qué quieres hacer: 1:Añadir tarea, 2:Marcar completada, 3:Mostrar, 4:Salir "))
+    if n == 1:
+        tarea_nueva = input("Dime la tarea que quieres añadir: ")
+        añadir_tarea(tarea_nueva)
+    elif n == 2:
+        print (lista)
+        posicion = int(input("Posición de la tarea completada: ")) - 1
+        borrar_si_acabada(posicion)
+    elif n == 3:
+        for numero, tarea in enumerate(lista, 1):
+            print(numero, tarea)
+    elif n == 4:
+        break
+    
 
 
-añadir_tarea('lavarcan')
-borrar_si_acabada()
-print(lista)
+
 
 
 

@@ -8,7 +8,7 @@ while True :
         continue
     else :
         print ("Numero Valido")
-        print(intentos,"Intentos")
         intentos += 1
+        print(intentos,"Intentos")
         break
 

@@ -46,7 +46,7 @@ def piedrapapertijera():
                 marcj1 = (marcj1+1)
             elif eleccion == tijera and eleccion_machine == tijera:
                 print("Empate , prueba de nuevo")
-            print("El marcador actual es: ",marcj1 ,"-", marcai)
+            print("El marcador actual es: Tú ",marcj1 ,"- Máquina ", marcai)
 
         if marcai == 3:
             print ("Ha ganado la máquina")
