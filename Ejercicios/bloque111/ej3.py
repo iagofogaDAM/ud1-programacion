@@ -2,7 +2,8 @@
 def añadir_dicc(agenda):
     nombre = input("Nombre")
     numero = input("Numero")
-    agenda[nombre] = numero
+    if nombre not in agenda:
+     agenda[nombre] = numero
     # print(agenda)
 
 def buscar_contacto(agenda):
@@ -15,10 +16,8 @@ def borrar_contacto(agenda):
     del agenda[nombre]
 
 def mostrar_orden(agenda):
-    agendaor = list(agenda.keys())
-    agendaor.sort()
-    print(agendaor)
-
+for i in sorted(agenda):
+    print(i, agenda[i])
 
 
 
@@ -44,3 +43,9 @@ def ejercicio(agenda):
 
 agenda = dict()
 ejercicio(agenda)
+
+agenda = {'paco': '1996', 'lucia': '1995', 'amaia': '1993', 'zahori': '1991', 'jose luis': '1997'}
+# paco = sorted(agenda)
+
+# print(paco)
+
